@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 40" width="1200" height="40" role="img" aria-label="Separador">
+<style>.p{stroke-dasharray:60 1400;animation:corre 3.2s linear infinite}@keyframes corre{from{stroke-dashoffset:60}to{stroke-dashoffset:-1400}}@media (prefers-reduced-motion:reduce){.p{animation:none;stroke-dasharray:none;stroke-opacity:.0}}</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#FC6608" stop-opacity="0"/><stop offset=".2" stop-color="#FC6608"/><stop offset=".8" stop-color="#87C24E"/><stop offset="1" stop-color="#87C24E" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 20H520l12-10 10 22 14-26 12 30 10-16 8 0H1200" fill="none" stroke="url(#g)" stroke-opacity=".55" stroke-width="2" stroke-linejoin="round"/>
+<path class="p" d="M0 20H520l12-10 10 22 14-26 12 30 10-16 8 0H1200" fill="none" stroke="url(#g)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
